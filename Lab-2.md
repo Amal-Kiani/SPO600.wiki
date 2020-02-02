@@ -3,7 +3,6 @@
      because the color value is incremented every time the subroutine loops.
 <br><br>
 9. What visual effect does this cause, and how many colors are on the screen? Why? 
-<br>
      The same thing as before is displayed except this time the colomns appear to be thickers. The lsr
      command causes the current color to be outputted twice before it the color increments.
 <br><br>
