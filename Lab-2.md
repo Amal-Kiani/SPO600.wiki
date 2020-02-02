@@ -1,5 +1,4 @@
 7. What visual effect does this cause, and how many colors are on the screen? Why? 
-<br>
      instead of displaying a solid yellow color, it displays columns of varying colors. This happens              
      because the color value is incremented every time the subroutine loops.
 <br><br>
